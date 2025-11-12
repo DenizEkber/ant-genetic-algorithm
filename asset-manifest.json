@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/DenizEkber/ant-genetic-algorithm.git/static/css/main.d77bda83.css",
-    "main.js": "/DenizEkber/ant-genetic-algorithm.git/static/js/main.8edae361.js",
-    "static/js/453.db023663.chunk.js": "/DenizEkber/ant-genetic-algorithm.git/static/js/453.db023663.chunk.js",
-    "static/media/logo.svg": "/DenizEkber/ant-genetic-algorithm.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/DenizEkber/ant-genetic-algorithm.git/index.html",
-    "main.d77bda83.css.map": "/DenizEkber/ant-genetic-algorithm.git/static/css/main.d77bda83.css.map",
-    "main.8edae361.js.map": "/DenizEkber/ant-genetic-algorithm.git/static/js/main.8edae361.js.map",
-    "453.db023663.chunk.js.map": "/DenizEkber/ant-genetic-algorithm.git/static/js/453.db023663.chunk.js.map"
+    "main.css": "/ant-genetic-algorithm/static/css/main.d77bda83.css",
+    "main.js": "/ant-genetic-algorithm/static/js/main.59441c09.js",
+    "static/js/453.db023663.chunk.js": "/ant-genetic-algorithm/static/js/453.db023663.chunk.js",
+    "static/media/logo.svg": "/ant-genetic-algorithm/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/ant-genetic-algorithm/index.html",
+    "main.d77bda83.css.map": "/ant-genetic-algorithm/static/css/main.d77bda83.css.map",
+    "main.59441c09.js.map": "/ant-genetic-algorithm/static/js/main.59441c09.js.map",
+    "453.db023663.chunk.js.map": "/ant-genetic-algorithm/static/js/453.db023663.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d77bda83.css",
-    "static/js/main.8edae361.js"
+    "static/js/main.59441c09.js"
   ]
 }
